@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P2P Audio Call</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎙️ P2P Audio Call</h1>
+    
+    <div class="card">
+      <div class="input-group">
+        <label for="roomId">Room ID</label>
+        <input type="text" id="roomId" placeholder="Enter room ID..." maxlength="50">
+      </div>
+      
+      <div class="button-group">
+        <button id="joinBtn" class="btn primary">Join Room</button>
+        <button id="leaveBtn" class="btn secondary" disabled>Leave</button>
+      </div>
+    </div>
+    
+    <div class="status-card">
+      <div class="status-row">
+        <span class="label">Connection:</span>
+        <span id="connectionStatus" class="status disconnected">Disconnected</span>
+      </div>
+      <div class="status-row">
+        <span class="label">Call:</span>
+        <span id="callStatus" class="status">Not in call</span>
+      </div>
+      <div class="status-row">
+        <span class="label">Network:</span>
+        <span id="networkStatus" class="status">—</span>
+      </div>
+    </div>
+    
+    <div class="audio-visualizer">
+      <div class="visualizer-label">Local Audio</div>
+      <canvas id="localVisualizer" width="300" height="50"></canvas>
+      <div class="visualizer-label">Remote Audio</div>
+      <canvas id="remoteVisualizer" width="300" height="50"></canvas>
+    </div>
+    
+    <!-- Hidden audio element for remote audio playback -->
+    <audio id="remoteAudio" autoplay></audio>
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+</html>

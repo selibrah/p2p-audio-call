@@ -1,0 +1,12 @@
+{
+  "name": "p2p-audio-signaling-server",
+  "version": "1.0.0",
+  "description": "WebSocket signaling server for P2P audio calls",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}

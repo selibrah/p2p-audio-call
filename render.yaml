@@ -1,0 +1,13 @@
+# Render Blueprint
+# Deploy with: render blueprint sync
+
+services:
+  - type: web
+    name: p2p-audio-signaling
+    runtime: node
+    buildCommand: cd server && npm install
+    startCommand: node server/server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+    plan: free

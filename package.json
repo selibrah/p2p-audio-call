@@ -1,0 +1,13 @@
+{
+    "name": "p2p-audio-call",
+    "version": "1.0.0",
+    "description": "P2P Audio Call with WebRTC and WebSocket signaling",
+    "private": true,
+    "scripts": {
+        "start": "node server/server.js",
+        "dev": "node server/server.js"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}
